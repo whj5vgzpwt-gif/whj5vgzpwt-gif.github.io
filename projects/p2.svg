@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a100d"/>
+      <stop offset="1" stop-color="#0e1612"/>
+    </linearGradient>
+    <linearGradient id="bus" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d2430"/>
+      <stop offset="1" stop-color="#12161f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g stroke="#ffffff" stroke-opacity="0.04">
+    <path d="M0 180h1600M0 360h1600M0 540h1600M0 720h1600M200 0v900M400 0v900M600 0v900M800 0v900M1000 0v900M1200 0v900M1400 0v900"/>
+  </g>
+  <circle cx="1290" cy="210" r="72" fill="#f0efe6" opacity="0.16"/>
+  <circle cx="1290" cy="210" r="52" fill="#f0efe6" opacity="0.2"/>
+  <path d="M0 560 L240 392 L410 528 L610 352 L820 540 L1040 410 L1240 536 L1600 400 V900 H0 Z" fill="#16341f" opacity="0.55"/>
+  <path d="M0 620 L260 470 L470 596 L690 430 L920 600 L1160 470 L1390 596 L1600 520 V900 H0 Z" fill="#1e5331" opacity="0.5"/>
+  <path d="M0 690 L300 560 L520 670 L760 520 L1000 680 L1240 560 L1460 676 L1600 610 V900 H0 Z" fill="#2b7a45" opacity="0.4"/>
+  <path d="M100 706 C 420 620, 720 820, 1180 706" fill="none" stroke="#bef264" stroke-opacity="0.6" stroke-width="4" stroke-dasharray="2 14" stroke-linecap="round"/>
+  <g>
+    <rect x="430" y="618" width="740" height="196" rx="20" fill="url(#bus)" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2"/>
+    <path d="M430 668h740" stroke="#ffffff" stroke-opacity="0.1"/>
+    <rect x="472" y="690" width="90" height="52" rx="10" fill="#0d1118"/>
+    <rect x="578" y="690" width="90" height="52" rx="10" fill="#0d1118"/>
+    <rect x="684" y="690" width="90" height="52" rx="10" fill="#0d1118"/>
+    <rect x="790" y="690" width="90" height="52" rx="10" fill="#0d1118"/>
+    <rect x="896" y="690" width="90" height="52" rx="10" fill="#0d1118"/>
+    <rect x="1002" y="690" width="90" height="52" rx="10" fill="#0d1118"/>
+    <path d="M430 782h740" stroke="#bef264" stroke-opacity="0.85" stroke-width="10"/>
+    <circle cx="524" cy="802" r="34" fill="#0d0f14" stroke="#ffffff" stroke-opacity="0.22" stroke-width="3"/>
+    <circle cx="1084" cy="802" r="34" fill="#0d0f14" stroke="#ffffff" stroke-opacity="0.22" stroke-width="3"/>
+    <circle cx="524" cy="802" r="13" fill="#5c6478"/>
+    <circle cx="1084" cy="802" r="13" fill="#5c6478"/>
+    <text x="830" y="762" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="36" font-weight="600" fill="#ececf0">绿水青山号</text>
+    <text x="466" y="736" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#bef264">GREEN</text>
+  </g>
+  <text x="52" y="86" font-family="Consolas, monospace" font-size="20" letter-spacing="8" fill="#bef264">GREEN MOBILITY / 02</text>
+  <text x="52" y="836" font-family="Microsoft YaHei, sans-serif" font-size="58" font-weight="600" fill="#ececf0">绿水青山号 · 公交车身</text>
+  <text x="52" y="878" font-family="Consolas, monospace" font-size="18" letter-spacing="4" fill="#9a9aa4">BUS BRANDING — LOW-CARBON CITY ROUTE</text>
+</svg>

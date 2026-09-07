@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="sil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3c3c49"/>
+      <stop offset="1" stop-color="#16161e"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bef264" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#3b5bdb" stop-opacity="0.1"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.36" r="0.62">
+      <stop offset="0" stop-color="#3b3b49" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#0d0d13" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="#0d0d13"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+  <rect width="800" height="1000" fill="url(#halo)"/>
+  <g stroke="#ffffff" stroke-opacity="0.045">
+    <path d="M0 250h800M0 500h800M0 750h800M200 0v1000M400 0v1000M600 0v1000"/>
+  </g>
+  <circle cx="400" cy="352" r="236" fill="none" stroke="#bef264" stroke-opacity="0.22"/>
+  <circle cx="400" cy="352" r="222" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <g>
+    <ellipse cx="400" cy="348" rx="98" ry="116" fill="url(#sil)"/>
+    <path d="M400 458c-62 0-104 56-108 148h216c-4-92-46-148-108-148z" fill="url(#sil)"/>
+  </g>
+  <circle cx="752" cy="128" r="7" fill="#bef264"/>
+  <text x="52" y="880" font-family="Consolas, monospace" font-size="19" letter-spacing="6" fill="#5d5d68">HUMAN × AI × BRAND</text>
+  <text x="50" y="932" font-family="Microsoft YaHei, sans-serif" font-size="44" font-weight="600" fill="#ececf0">柯蕴妍</text>
+  <text x="230" y="927" font-family="Consolas, monospace" font-size="17" letter-spacing="4" fill="#9a9aa4">YUNYAN KE</text>
+</svg>
