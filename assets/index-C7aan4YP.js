@@ -7149,7 +7149,7 @@ const projects = [
     category: "IP 形象 / 品牌文创",
     award: "第 13 届未来设计师大赛 · 省级二等奖（第一作者）",
     year: "2025",
-    image: "/projects/p1.jpg",
+    image: "/projects/optimized/p1.webp",
     thumb: "/projects/thumbs/p1.webp",
     tags: ["AI 生成", "IP 设计", "表情包"],
     detail: {
@@ -7185,7 +7185,7 @@ const projects = [
     category: "动画短片 / 视频制作",
     award: "第 13 届未来设计师大赛 · 省级三等奖",
     year: "2025",
-    image: "/projects/p2.jpg",
+    image: "/projects/optimized/p2.webp",
     thumb: "/projects/thumbs/p2.webp",
     tags: ["动画", "视频设计", "创意视频"],
     detail: {
@@ -7216,7 +7216,7 @@ const projects = [
     category: "品牌视觉 / 活动设计",
     award: "上海锋锦管理咨询 · 暑期实习落地项目",
     year: "2025",
-    image: "/projects/p3.jpg",
+    image: "/projects/optimized/p3.webp",
     thumb: "/projects/thumbs/p3.webp",
     tags: ["海报设计", "品牌规范", "AI 多稿"],
     detail: {
@@ -7249,7 +7249,7 @@ const projects = [
     category: "UI 设计 / 交互",
     award: "交互设计课程·项目与实践",
     year: "2026",
-    image: "/projects/p4-cover.png",
+    image: "/projects/optimized/p4-cover.webp",
     thumb: "/projects/thumbs/p4-cover.webp",
     tags: ["Figma", "界面设计", "组件规范"],
     detail: {
@@ -7289,7 +7289,7 @@ const projects = [
     category: "书籍装帧 / 版式设计",
     award: "汉字里的她故事 · 书籍装帧设计",
     year: "2026",
-    image: "/projects/p5-photo.jpg",
+    image: "/projects/optimized/p5-photo.webp",
     thumb: "/projects/thumbs/p5-photo.webp",
     tags: ["书籍", "女性力量", "装帧设计"],
     detail: {
@@ -7325,7 +7325,7 @@ const projects = [
     category: "包装设计 / 品牌提案",
     award: "包装设计课程 · 品牌包装全案",
     year: "2026",
-    image: "/projects/p11.jpg",
+    image: "/projects/optimized/p11.webp",
     thumb: "/projects/thumbs/p11.webp",
     tags: ["包装设计", "海鲜品牌", "品牌提案"],
     detail: {
@@ -7377,7 +7377,7 @@ const projects = [
     category: "插画 / 平面创作",
     award: "个人系列创作 · 装饰性插画探索",
     year: "2024",
-    image: "/projects/p6.jpg",
+    image: "/projects/optimized/p6.webp",
     thumb: "/projects/thumbs/p6.webp",
     tags: ["装饰插画", "纹样", "视觉实验"],
     detail: {
@@ -7428,7 +7428,7 @@ const projects = [
     category: "平面插画 / 品牌创意",
     award: "泡泡玛特主题创意征集 · 平面类作品",
     year: "2025",
-    image: "/projects/p7.jpg",
+    image: "/projects/optimized/p7.webp",
     thumb: "/projects/thumbs/p7.webp",
     tags: ["插画", "IP 形象", "品牌创意"],
     detail: {
@@ -7463,7 +7463,7 @@ const projects = [
     category: "字体设计 / 方正奖参赛",
     award: "第 13 届方正奖设计大赛 · 字体设计类 · 参赛作品",
     year: "2024",
-    image: "/projects/p8.jpg",
+    image: "/projects/optimized/p8.webp",
     thumb: "/projects/thumbs/p8.webp",
     tags: ["字体设计", "中文字体", "方正奖"],
     detail: {
@@ -7499,7 +7499,7 @@ const projects = [
     category: "招贴设计 / 公益海报",
     award: "招贴设计课程 · 系列作品",
     year: "2024",
-    image: "/projects/p9.jpg",
+    image: "/projects/optimized/p9.webp",
     thumb: "/projects/thumbs/p9.webp",
     tags: ["招贴设计", "公益海报", "环保"],
     detail: {
@@ -7535,7 +7535,7 @@ const projects = [
     category: "图形设计 / 海报创作",
     award: "图形设计课程 · 系列作品",
     year: "2024",
-    image: "/projects/p10.jpg",
+    image: "/projects/optimized/p10.webp",
     thumb: "/projects/thumbs/p10.webp",
     tags: ["图形设计", "海报设计", "视觉叙事"],
     detail: {
@@ -7570,7 +7570,7 @@ const projects = [
     category: "品牌标志 / VI 设计",
     award: "品牌标志设计课程 · 提案与实践",
     year: "2026",
-    image: "/projects/logo-cover.jpg",
+    image: "/projects/optimized/logo-cover.webp",
     thumb: "/projects/thumbs/logo-cover.webp",
     tags: ["标志设计", "VI 规范", "提案"],
     detail: {
@@ -23007,7 +23007,7 @@ function About() {
       }
     ) }),
     /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "about__grid", children: [
-      /* @__PURE__ */ jsxRuntimeExports.jsx(Reveal, { className: "about__media", children: /* @__PURE__ */ jsxRuntimeExports.jsx("figure", { className: "about__portrait", children: /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: "/portrait-photo.jpg", alt: "柯蕴妍的人物肖像" }) }) }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx(Reveal, { className: "about__media", children: /* @__PURE__ */ jsxRuntimeExports.jsx("figure", { className: "about__portrait", children: /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: "/portrait-photo.webp", alt: "柯蕴妍的人物肖像", loading: "lazy", decoding: "async" }) }) }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "about__body", children: [
         /* @__PURE__ */ jsxRuntimeExports.jsx(Reveal, { children: /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "about__lead", children: profile.lead }) }),
         profile.intro.map((p2, i) => {
@@ -24682,6 +24682,10 @@ function InfiniteMenu({
   );
 }
 const pad$1 = (n2) => String(n2).padStart(2, "0");
+const previewSrc = (src) => {
+  if (!src || !src.startsWith("/works/")) return src;
+  return src.replace("/works/", "/works/previews/").replace(/\.(jpe?g|png)$/i, ".webp");
+};
 const IconSoundOn = () => /* @__PURE__ */ jsxRuntimeExports.jsxs("svg", { viewBox: "0 0 24 24", width: "15", height: "15", fill: "none", stroke: "currentColor", strokeWidth: "1.7", strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": "true", children: [
   /* @__PURE__ */ jsxRuntimeExports.jsx("path", { d: "M4 9v6h4l5 4V5L8 9H4z" }),
   /* @__PURE__ */ jsxRuntimeExports.jsx("path", { d: "M16.5 8.5a5 5 0 0 1 0 7" }),
@@ -24773,7 +24777,19 @@ function BoardStack({ images, layout: layout2 = "stack", cols = 2 }) {
               onClick: () => setZoom(i),
               "aria-label": `放大浏览：${captionOf(im, i)}`,
               children: [
-                /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: im.src, alt: captionOf(im, i), loading: "lazy" }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx(
+                  "img",
+                  {
+                    src: previewSrc(im.src),
+                    alt: captionOf(im, i),
+                    loading: "lazy",
+                    decoding: "async",
+                    onError: (e) => {
+                      e.currentTarget.onerror = null;
+                      e.currentTarget.src = im.src;
+                    }
+                  }
+                ),
                 /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "board__zoom", "aria-hidden": "true", children: /* @__PURE__ */ jsxRuntimeExports.jsx(IconZoom, {}) })
               ]
             }
@@ -24799,7 +24815,7 @@ function BoardStack({ images, layout: layout2 = "stack", cols = 2 }) {
             /* @__PURE__ */ jsxRuntimeExports.jsx("button", { type: "button", className: "wm-zoom__btn", onClick: () => setZoom(null), "aria-label": "关闭", children: /* @__PURE__ */ jsxRuntimeExports.jsx(IconClose$1, {}) })
           ] })
         ] }),
-        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "wm-zoom__scroll", children: /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: images[zoom].src, alt: captionOf(images[zoom], zoom) }) })
+        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "wm-zoom__scroll", children: /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: images[zoom].src, alt: captionOf(images[zoom], zoom), decoding: "async" }) })
       ] }) }),
       document.body
     )
@@ -24839,7 +24855,20 @@ function CardSwiper({ images, interval = 3200, note }) {
       children: [
         /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "wm-cards__viewport", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "wm-cards__track", style: { transform: `translateX(-${idx * 100}%)` }, children: images.map((im, i) => /* @__PURE__ */ jsxRuntimeExports.jsxs("figure", { className: "wm-cards__slide", children: [
-            /* @__PURE__ */ jsxRuntimeExports.jsx("img", { src: im.src, alt: im.caption || `名片 ${pad$1(i + 1)}`, loading: "lazy", draggable: "false" }),
+            /* @__PURE__ */ jsxRuntimeExports.jsx(
+              "img",
+              {
+                src: previewSrc(im.src),
+                alt: im.caption || `名片 ${pad$1(i + 1)}`,
+                loading: "lazy",
+                decoding: "async",
+                draggable: "false",
+                onError: (e) => {
+                  e.currentTarget.onerror = null;
+                  e.currentTarget.src = im.src;
+                }
+              }
+            ),
             /* @__PURE__ */ jsxRuntimeExports.jsx("figcaption", { className: "wm-cards__cap", children: im.caption || `名片 ${pad$1(i + 1)}` })
           ] }, i)) }),
           images.length > 1 && /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
@@ -25592,7 +25621,7 @@ function Contact() {
   ] });
 }
 const CONFIG = {
-  image: "/pattern-src.jpg",
+  image: "/pattern-src.webp",
   // base photo (插画3)
   slices: 18,
   // Slices
