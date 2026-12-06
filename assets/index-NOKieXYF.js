@@ -7150,6 +7150,7 @@ const projects = [
     award: "第 13 届未来设计师大赛 · 省级二等奖（第一作者）",
     year: "2025",
     image: "/projects/p1.jpg",
+    thumb: "/projects/thumbs/p1.webp",
     tags: ["AI 生成", "IP 设计", "表情包"],
     detail: {
       role: "IP 形象设计 · 表情包延展",
@@ -7185,6 +7186,7 @@ const projects = [
     award: "第 13 届未来设计师大赛 · 省级三等奖",
     year: "2025",
     image: "/projects/p2.jpg",
+    thumb: "/projects/thumbs/p2.webp",
     tags: ["动画", "视频设计", "创意视频"],
     detail: {
       role: "视觉与动态设计",
@@ -7215,6 +7217,7 @@ const projects = [
     award: "上海锋锦管理咨询 · 暑期实习落地项目",
     year: "2025",
     image: "/projects/p3.jpg",
+    thumb: "/projects/thumbs/p3.webp",
     tags: ["海报设计", "品牌规范", "AI 多稿"],
     detail: {
       role: "品牌视觉 · 物料设计（实习落地）",
@@ -7247,6 +7250,7 @@ const projects = [
     award: "交互设计课程·项目与实践",
     year: "2026",
     image: "/projects/p4-cover.png",
+    thumb: "/projects/thumbs/p4-cover.webp",
     tags: ["Figma", "界面设计", "组件规范"],
     detail: {
       intro: [
@@ -7286,6 +7290,7 @@ const projects = [
     award: "汉字里的她故事 · 书籍装帧设计",
     year: "2026",
     image: "/projects/p5-photo.jpg",
+    thumb: "/projects/thumbs/p5-photo.webp",
     tags: ["书籍", "女性力量", "装帧设计"],
     detail: {
       role: "书籍装帧 · 版式设计",
@@ -7321,6 +7326,7 @@ const projects = [
     award: "包装设计课程 · 品牌包装全案",
     year: "2026",
     image: "/projects/p11.jpg",
+    thumb: "/projects/thumbs/p11.webp",
     tags: ["包装设计", "海鲜品牌", "品牌提案"],
     detail: {
       role: "品牌包装设计 · 提案全案",
@@ -7372,6 +7378,7 @@ const projects = [
     award: "个人系列创作 · 装饰性插画探索",
     year: "2024",
     image: "/projects/p6.jpg",
+    thumb: "/projects/thumbs/p6.webp",
     tags: ["装饰插画", "纹样", "视觉实验"],
     detail: {
       role: "插画创作 · 视觉探索",
@@ -7422,6 +7429,7 @@ const projects = [
     award: "泡泡玛特主题创意征集 · 平面类作品",
     year: "2025",
     image: "/projects/p7.jpg",
+    thumb: "/projects/thumbs/p7.webp",
     tags: ["插画", "IP 形象", "品牌创意"],
     detail: {
       role: "插画创作 · IP 概念",
@@ -7456,6 +7464,7 @@ const projects = [
     award: "第 13 届方正奖设计大赛 · 字体设计类 · 参赛作品",
     year: "2024",
     image: "/projects/p8.jpg",
+    thumb: "/projects/thumbs/p8.webp",
     tags: ["字体设计", "中文字体", "方正奖"],
     detail: {
       role: "字体设计 · 参赛展板排版",
@@ -7491,6 +7500,7 @@ const projects = [
     award: "招贴设计课程 · 系列作品",
     year: "2024",
     image: "/projects/p9.jpg",
+    thumb: "/projects/thumbs/p9.webp",
     tags: ["招贴设计", "公益海报", "环保"],
     detail: {
       role: "主题海报 · 系列设计",
@@ -7526,6 +7536,7 @@ const projects = [
     award: "图形设计课程 · 系列作品",
     year: "2024",
     image: "/projects/p10.jpg",
+    thumb: "/projects/thumbs/p10.webp",
     tags: ["图形设计", "海报设计", "视觉叙事"],
     detail: {
       role: "图形创意 · 海报系列",
@@ -7560,6 +7571,7 @@ const projects = [
     award: "品牌标志设计课程 · 提案与实践",
     year: "2026",
     image: "/projects/logo-cover.jpg",
+    thumb: "/projects/thumbs/logo-cover.webp",
     tags: ["标志设计", "VI 规范", "提案"],
     detail: {
       role: "标志设计 · VI 系统 · 提案排版",
@@ -24189,6 +24201,7 @@ class InfiniteGridMenu {
       cancelAnimationFrame(this._rafId);
       this._rafId = null;
     }
+    this.isDisposed = true;
   }
   resize() {
     this.viewportSize = set(this.viewportSize || create(), this.canvas.clientWidth, this.canvas.clientHeight);
@@ -24270,6 +24283,7 @@ init_fn = function(onInit) {
 initTexture_fn = function() {
   const gl2 = this.gl;
   this.tex = createAndSetupTexture(gl2, gl2.LINEAR, gl2.LINEAR, gl2.CLAMP_TO_EDGE, gl2.CLAMP_TO_EDGE);
+  this.isDisposed = false;
   const itemCount = Math.max(1, this.items.length);
   this.atlasSize = Math.ceil(Math.sqrt(itemCount));
   const canvas = document.createElement("canvas");
@@ -24277,48 +24291,88 @@ initTexture_fn = function() {
   const cellSize = 512;
   canvas.width = this.atlasSize * cellSize;
   canvas.height = this.atlasSize * cellSize;
-  const loadImage = (item) => new Promise((resolve) => {
-    const img = new Image();
-    const timer = setTimeout(() => {
-      img.src = "";
-      resolve(null);
-    }, 9e3);
-    img.crossOrigin = "anonymous";
-    img.onload = () => {
-      clearTimeout(timer);
-      resolve(img);
-    };
-    img.onerror = () => {
-      clearTimeout(timer);
-      resolve(null);
-    };
-    img.src = item.image;
-  });
-  Promise.all(this.items.map(loadImage)).then((images) => {
-    images.forEach((itemImg, i) => {
-      const x2 = i % this.atlasSize * cellSize;
-      const y2 = Math.floor(i / this.atlasSize) * cellSize;
-      if (itemImg && itemImg.width > 0) {
-        const iw = itemImg.naturalWidth || itemImg.width;
-        const ih2 = itemImg.naturalHeight || itemImg.height;
-        const side = Math.min(iw, ih2);
-        const sx = (iw - side) / 2;
-        const sy = (ih2 - side) / 2;
-        ctx.drawImage(itemImg, sx, sy, side, side, x2, y2, cellSize, cellSize);
-      } else {
-        ctx.fillStyle = i % 2 ? "#efe3d6" : "#f7efe6";
-        ctx.fillRect(x2, y2, cellSize, cellSize);
-        ctx.fillStyle = "rgba(150, 90, 60, 0.6)";
-        ctx.font = '600 240px "Bodoni MT", Georgia, serif';
-        ctx.textAlign = "center";
-        ctx.textBaseline = "middle";
-        ctx.fillText(String(i + 1).padStart(2, "0"), x2 + cellSize / 2, y2 + cellSize / 2);
-      }
-    });
+  const upload = () => {
+    if (this.isDisposed) return;
     gl2.bindTexture(gl2.TEXTURE_2D, this.tex);
     gl2.texImage2D(gl2.TEXTURE_2D, 0, gl2.RGBA, gl2.RGBA, gl2.UNSIGNED_BYTE, canvas);
     gl2.generateMipmap(gl2.TEXTURE_2D);
+  };
+  let uploadQueued = false;
+  const queueUpload = () => {
+    if (uploadQueued || this.isDisposed) return;
+    uploadQueued = true;
+    requestAnimationFrame(() => {
+      uploadQueued = false;
+      upload();
+    });
+  };
+  const drawPlaceholder = (i) => {
+    const x2 = i % this.atlasSize * cellSize;
+    const y2 = Math.floor(i / this.atlasSize) * cellSize;
+    ctx.fillStyle = i % 2 ? "#efe3d6" : "#f7efe6";
+    ctx.fillRect(x2, y2, cellSize, cellSize);
+    ctx.fillStyle = "rgba(150, 90, 60, 0.6)";
+    ctx.font = '600 240px "Bodoni MT", Georgia, serif';
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText(String(i + 1).padStart(2, "0"), x2 + cellSize / 2, y2 + cellSize / 2);
+  };
+  for (let i = 0; i < itemCount; i += 1) drawPlaceholder(i);
+  upload();
+  const isSameOrigin = (src) => {
+    try {
+      return new URL(src, window.location.href).origin === window.location.origin;
+    } catch {
+      return true;
+    }
+  };
+  const loadImage = (item, attempt = 0) => new Promise((resolve) => {
+    const img = new Image();
+    img.decoding = "async";
+    if (!isSameOrigin(item.image)) img.crossOrigin = "anonymous";
+    img.onload = () => resolve(img);
+    img.onerror = () => {
+      if (this.isDisposed || attempt >= 1) {
+        resolve(null);
+        return;
+      }
+      setTimeout(() => resolve(loadImage(item, attempt + 1)), 800);
+    };
+    if (attempt === 0) {
+      img.src = item.image;
+      return;
+    }
+    try {
+      const retryUrl = new URL(item.image, window.location.href);
+      retryUrl.searchParams.set("_retry", String(attempt));
+      img.src = retryUrl.href;
+    } catch {
+      img.src = item.image;
+    }
   });
+  const drawItem = (itemImg, i) => {
+    if (this.isDisposed || !itemImg || !itemImg.width) return;
+    const x2 = i % this.atlasSize * cellSize;
+    const y2 = Math.floor(i / this.atlasSize) * cellSize;
+    const iw = itemImg.naturalWidth || itemImg.width;
+    const ih2 = itemImg.naturalHeight || itemImg.height;
+    const side = Math.min(iw, ih2);
+    const sx = (iw - side) / 2;
+    const sy = (ih2 - side) / 2;
+    ctx.drawImage(itemImg, sx, sy, side, side, x2, y2, cellSize, cellSize);
+    queueUpload();
+  };
+  const queue = this.items.map((item, i) => ({ item, i }));
+  const worker = async () => {
+    while (queue.length) {
+      const next = queue.shift();
+      if (!next) return;
+      const itemImg = await loadImage(next.item);
+      if (this.isDisposed) return;
+      drawItem(itemImg, next.i);
+    }
+  };
+  Promise.all([worker(), worker(), worker(), worker()]);
 };
 initDiscInstances_fn = function(count) {
   const gl2 = this.gl;
@@ -24838,7 +24892,7 @@ function CardSwiper({ images, interval = 3200, note }) {
 }
 const pad = (n2) => String(n2).padStart(2, "0");
 const worksMenuItems = projects.map((p2) => ({
-  image: p2.image,
+  image: p2.thumb || p2.image,
   title: p2.title,
   description: `${p2.category} · ${p2.year}`
 }));
